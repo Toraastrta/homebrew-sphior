@@ -3,8 +3,8 @@
 class SphiorScan < Formula
   desc "Deterministic security scanner for secrets, CWE patterns and taint flows"
   homepage "https://sphior.com/code"
-  url "https://registry.npmjs.org/@sphior/scan/-/scan-0.1.11.tgz"
-  sha256 "e96135257690e87fa46ae0f04ba8e01db4141f90e5159905cd26b8fbdb75911b"
+  url "https://registry.npmjs.org/@sphior/scan/-/scan-0.1.12.tgz"
+  sha256 "7e1d3e94a6d370d24fde45756d5a234205ac8104d45d29ccf1b68bd0b879df85"
   license "MIT"
 
   depends_on "node"
